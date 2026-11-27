@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.idea/
+devices.db
+devices.db-*
+eszkozok.db
+eszkozok.db-*
