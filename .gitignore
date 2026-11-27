@@ -3,5 +3,3 @@ __pycache__/
 .idea/
 devices.db
 devices.db-*
-eszkozok.db
-eszkozok.db-*
